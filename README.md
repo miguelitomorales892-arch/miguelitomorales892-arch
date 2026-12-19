@@ -1,4 +1,4 @@
-<img src="./assets/sakura.webp" width="100%" alt="young boy · AI 应用与 Java 后端 · 桜の帰り道，粉发女孩和黑猫身后，电车正驶过富士山下的海湾">
+<img src="./assets/sakura-night.webp" width="100%" alt="young boy · 桜の帰り道，粉发女孩和黑猫身后，电车正驶过富士山下的海湾">
 
 <img align="left" src="./assets/library.png" width="68" alt="知据">
 
