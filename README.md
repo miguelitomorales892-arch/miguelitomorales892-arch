@@ -1,13 +1,5 @@
-<img src="./assets/sakura-night.webp" width="100%" alt="young boy · 桜の帰り道，粉发女孩和黑猫身后，电车正驶过富士山下的海湾">
+<img src="./assets/blossom.webp" width="100%" alt="young boy · 桜の帰り道，樱花与粉色晚霞下，电车驶过富士山脚的海湾">
 
-<img align="left" src="./assets/library.png" width="68" alt="知据">
+<a href="https://github.com/miguelitomorales892-arch/zhiju-rag"><picture><source media="(max-width: 1011px)" srcset="./assets/zhiju-0-m.png"><img align="middle" width="70%" src="./assets/zhiju-0.png" alt="知据 · 跨库检索与问答。一次检索多份技术文档，点击引用可定位到原文行。 Python / LangChain / FastAPI"></picture></a><a href="https://github.com/miguelitomorales892-arch/zhiju-rag#界面演示"><picture><source media="(max-width: 1011px)" srcset="./assets/zhiju-1-m.png"><img align="middle" width="15%" src="./assets/zhiju-1.png" alt="知据 · 界面演示"></picture></a><a href="https://github.com/miguelitomorales892-arch/zhiju-rag#实测结果"><picture><source media="(max-width: 1011px)" srcset="./assets/zhiju-2-m.png"><img align="middle" width="15%" src="./assets/zhiju-2.png" alt="知据 · 评测结果"></picture></a>
 
-**[知据](https://github.com/miguelitomorales892-arch/zhiju-rag)　跨库检索与问答**  
-一次提问，查阅多份技术文档。点击回答里的引用，就能回到原文对应的那一行。  
-`Python` `LangChain` `FastAPI`　[界面演示](https://github.com/miguelitomorales892-arch/zhiju-rag#界面演示) · [评测结果](https://github.com/miguelitomorales892-arch/zhiju-rag#实测结果)
-
-<img align="left" src="./assets/ramen.png" width="68" alt="苍穹外卖">
-
-**[苍穹外卖](https://github.com/miguelitomorales892-arch/sky-take-out)　点餐与门店管理**  
-顾客在小程序下单，商家实时收到来单提醒，接单后跟踪配送进度。  
-`Java` `Spring Boot` `Redis`　[下单流程](https://github.com/miguelitomorales892-arch/sky-take-out#下单与履约) · [接口索引](https://github.com/miguelitomorales892-arch/sky-take-out#接口索引)
+<a href="https://github.com/miguelitomorales892-arch/sky-take-out"><picture><source media="(max-width: 1011px)" srcset="./assets/sky-0-m.png"><img align="middle" width="70%" src="./assets/sky-0.png" alt="苍穹外卖 · 点餐与门店管理。顾客在小程序下单，商家实时接收提醒并跟踪配送。 Java / Spring Boot / Redis"></picture></a><a href="https://github.com/miguelitomorales892-arch/sky-take-out#下单与履约"><picture><source media="(max-width: 1011px)" srcset="./assets/sky-1-m.png"><img align="middle" width="15%" src="./assets/sky-1.png" alt="苍穹外卖 · 下单流程"></picture></a><a href="https://github.com/miguelitomorales892-arch/sky-take-out#接口索引"><picture><source media="(max-width: 1011px)" srcset="./assets/sky-2-m.png"><img align="middle" width="15%" src="./assets/sky-2.png" alt="苍穹外卖 · 接口索引"></picture></a>
