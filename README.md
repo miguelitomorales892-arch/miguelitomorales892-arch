@@ -1,4 +1,4 @@
-<img src="./assets/gold.webp" width="100%" alt="young boy · 金色の夢，金发双马尾少女闭眼站在光里，黑丝带和扫帚随风飞舞">
+<img src="./assets/yami.webp" width="100%" alt="Yami · 金色の闇，金发双马尾少女闭眼站在光里，黑丝带和扫帚随风飞舞">
 
 <a href="https://github.com/miguelitomorales892-arch/zhiju-rag"><picture><source media="(max-width: 1011px)" srcset="./assets/gold-zhiju-0-m.png"><img align="middle" width="70%" src="./assets/gold-zhiju-0.png" alt="知据 · 跨库检索与问答。一次检索多份技术文档，点击引用可定位到原文行。 Python / LangChain / FastAPI"></picture></a><a href="https://github.com/miguelitomorales892-arch/zhiju-rag#界面演示"><picture><source media="(max-width: 1011px)" srcset="./assets/gold-zhiju-1-m.png"><img align="middle" width="15%" src="./assets/gold-zhiju-1.png" alt="知据 · 界面演示"></picture></a><a href="https://github.com/miguelitomorales892-arch/zhiju-rag#实测结果"><picture><source media="(max-width: 1011px)" srcset="./assets/gold-zhiju-2-m.png"><img align="middle" width="15%" src="./assets/gold-zhiju-2.png" alt="知据 · 评测结果"></picture></a>
 
