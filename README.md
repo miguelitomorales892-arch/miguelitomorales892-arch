@@ -1,4 +1,4 @@
-<img src="./assets/yami-charm.webp" width="100%" alt="Yami · 金色の闇 · Golden Darkness，金发双马尾的小暗和黑丝带鲷鱼烧挂饰">
+<img src="./assets/yami-eclipse.webp" width="100%" alt="Yami · 金色の闇 · Golden Darkness，金色日食下的小暗与城市灯火">
 
 <a href="https://github.com/miguelitomorales892-arch/zhiju-rag"><picture><source media="(max-width: 1011px)" srcset="./assets/chibi-zhiju-0-m.png"><img align="middle" width="70%" src="./assets/chibi-zhiju-0.png" alt="知据 · 跨库检索与问答。一次检索多份技术文档，点击引用可定位到原文行。 Python / LangChain / FastAPI"></picture></a><a href="https://github.com/miguelitomorales892-arch/zhiju-rag#界面演示"><picture><source media="(max-width: 1011px)" srcset="./assets/gold-zhiju-1-m.png"><img align="middle" width="15%" src="./assets/gold-zhiju-1.png" alt="知据 · 界面演示"></picture></a><a href="https://github.com/miguelitomorales892-arch/zhiju-rag#实测结果"><picture><source media="(max-width: 1011px)" srcset="./assets/gold-zhiju-2-m.png"><img align="middle" width="15%" src="./assets/gold-zhiju-2.png" alt="知据 · 评测结果"></picture></a>
 
