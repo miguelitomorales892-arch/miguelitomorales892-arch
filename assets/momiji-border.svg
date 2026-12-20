@@ -1,0 +1,43 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1200" height="74" viewBox="0 0 1200 74" stroke-linecap="round" stroke-linejoin="round">
+<title>紅葉と水引</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+  <stop stop-color="#b77720"/><stop offset=".38" stop-color="#f0bf5d"/><stop offset=".66" stop-color="#b97a1c"/><stop offset="1" stop-color="#e5a83b"/>
+ </linearGradient>
+ <linearGradient id="cord" x1="0" y1="0" x2="1" y2="0">
+  <stop stop-color="#aa2c2e"/><stop offset=".6" stop-color="#cf4733"/><stop offset="1" stop-color="#8a1922"/>
+ </linearGradient>
+ <g id="leaf">
+  <path d="M0 11L-13 15L-9 10L-26 5L-20 3L-34 -10L-14 -6L-18 -13L-7 -6L-9 -18L-5 -15L0 -36L5 -15L9 -18L7 -6L18 -13L14 -6L34 -10L20 3L26 5L9 10L13 15Z"/>
+  <path d="M0 11V-36L5 -15L9 -18L7 -6L18 -13L14 -6L34 -10L20 3L26 5L9 10L13 15Z" fill="#851320" opacity=".23"/>
+  <path d="M0 10V-19M0 9L-19 -4M0 9L19 -4" fill="none" stroke="#ffdb80" stroke-width="1.9"/>
+  <path d="M0 10Q-2 20 7 28" fill="none" stroke="#bc6f27" stroke-width="2.8"/>
+ </g>
+ <path id="shine" d="M0 -12Q1 -1 9 0Q1 1 0 12Q-1 1 -9 0Q-1 -1 0 -12" fill="#cd8b28"/>
+ <g id="silk" fill="none">
+  <path d="M-7 0C-29 -27 -60 -25 -52 -7S-22 10 -6 -1C-33 -5 -40 22 -76 12" stroke="url(#cord)" stroke-width="5.6"/>
+  <path d="M-7 0C-29 -27 -60 -25 -52 -7S-22 10 -6 -1C-33 -5 -40 22 -76 12" stroke="#ffd692" stroke-width="1.1"/>
+  <path d="M-5 3C-28 -20 -50 -18 -45 -8S-18 9 -6 -4C-22 -12 -45 22 -87 6" stroke="#d49934" stroke-width="2"/>
+  <path d="M-9 4Q-36 6 -39 27L-30 23L-25 28Q-23 15 -9 4" fill="#b4322a"/>
+  <path d="M-13 6Q-28 13 -32 21" stroke="#f2bc61" stroke-width="1.6"/>
+ </g>
+</defs>
+<g transform="translate(0 37)">
+ <g id="half">
+  <path d="M4 0Q35 -3 65 -1H538L556 0L538 1H66Z" fill="url(#gold)"/>
+  <path d="M61 5H495l9 -1.2" stroke="#d59738" stroke-width="1.15" fill="none"/>
+  <path d="M62 0L68 -4L74 0L68 4Z" fill="#ba7726"/>
+  <use xlink:href="#leaf" transform="translate(36 -2) rotate(-32) scale(.88)" fill="#c13d25"/>
+  <use xlink:href="#leaf" transform="translate(68 -11) rotate(39) scale(.41)" fill="#efa530"/>
+  <use xlink:href="#shine" transform="translate(12 13) scale(.49)"/>
+  <use xlink:href="#shine" transform="translate(494 -6) scale(.72)"/>
+  <circle cx="478" cy="-6" r="1.8" fill="#b97822"/>
+  <use xlink:href="#silk" transform="translate(600 0)"/>
+ </g>
+ <use xlink:href="#half" transform="translate(1200 0) scale(-1 1)"/>
+ <g transform="translate(600 0)">
+  <path d="M-14 0L0 -15L14 0L0 15Z" fill="#173e39" stroke="#e1a344" stroke-width="2"/>
+  <use xlink:href="#shine" transform="scale(.71)"/>
+  <circle r="2.1" fill="#fff3c8"/>
+ </g>
+</g></svg>
