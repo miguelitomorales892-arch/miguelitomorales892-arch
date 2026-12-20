@@ -1,6 +1,6 @@
 <img src="./assets/yami-maple.webp" width="100%" alt="金色の闇 · Golden Darkness。红枫下，觉醒后的小暗与穿校服的她背靠背，旁边的书上放着鲷鱼烧。">
 
-<picture><source media="(max-width: 1011px)" srcset="./assets/yami-tools-m.png"><img width="100%" src="./assets/yami-tools.png" alt="技术栈 · Python / LangChain / FastAPI / Java / Spring Boot / MySQL / Redis / Docker"></picture>
+<picture><source media="(max-width: 1011px)" srcset="./assets/festive-tools-m.png"><img width="100%" src="./assets/festive-tools.png" alt="技术栈 · Python / LangChain / FastAPI / Java / Spring Boot / MySQL / Redis / Docker"></picture>
 
 <a href="https://github.com/miguelitomorales892-arch/zhiju-rag"><picture><source media="(max-width: 1011px)" srcset="./assets/momiji-zhiju-0-m.png"><img align="middle" width="70%" src="./assets/momiji-zhiju-0.png" alt="知据 · 跨库检索与问答。一次检索多份技术文档，点击引用可定位到原文行。 Python / LangChain / FastAPI"></picture></a><a href="https://github.com/miguelitomorales892-arch/zhiju-rag#界面演示"><picture><source media="(max-width: 1011px)" srcset="./assets/library-zhiju-1-m.png"><img align="middle" width="15%" src="./assets/library-zhiju-1.png" alt="知据 · 界面演示"></picture></a><a href="https://github.com/miguelitomorales892-arch/zhiju-rag#实测结果"><picture><source media="(max-width: 1011px)" srcset="./assets/library-zhiju-2-m.png"><img align="middle" width="15%" src="./assets/library-zhiju-2.png" alt="知据 · 评测结果"></picture></a>
 
