@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 226" width="800" height="226">
+<title>55 contributions · 2026-11-21 – 2026-12-20</title>
+<defs>
+<clipPath id="clip"><rect width="800" height="226" rx="22"/></clipPath>
+<linearGradient id="night" x2="0.9" y2="0.3"><stop stop-color="#315851"/><stop offset="1" stop-color="#122d30"/></linearGradient>
+<linearGradient id="bars" x2="0" y2="1"><stop stop-color="#fff0af"/><stop offset="1" stop-color="#da9235"/></linearGradient>
+<path id="star" d="M0-8Q1-1 6 0Q1 1 0 8Q-1 1-6 0Q-1-1 0-8" fill="#ffe19d"/>
+</defs>
+<g clip-path="url(#clip)" font-family="Segoe UI,Arial,sans-serif">
+<rect width="800" height="226" fill="url(#night)"/>
+<use href="#star" x="36" y="36"/>
+<text x="58" y="46" fill="#ffdb8d" font-size="26" font-weight="700" text-anchor="start" letter-spacing="1.2">55 CONTRIBUTIONS</text>
+<text x="766" y="46" fill="#fff3d5" font-size="25" font-weight="500" text-anchor="end" letter-spacing="0">11.21 — 12.20</text>
+<path d="M33 171H767" stroke="#f2cb7a" opacity=".19" stroke-dasharray="3 6"/>
+<path d="M33 127.5H767" stroke="#f2cb7a" opacity=".19" stroke-dasharray="3 6"/>
+<path d="M33 84H767" stroke="#f2cb7a" opacity=".19" stroke-dasharray="3 6"/>
+<rect x="38.2" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-11-21 · 0</title></rect>
+<text x="33" y="203" fill="#e3dbc0" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">11/21</text>
+<rect x="62.7" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-11-22 · 0</title></rect>
+<rect x="87.2" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-11-23 · 0</title></rect>
+<rect x="111.6" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-11-24 · 0</title></rect>
+<rect x="136.1" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-11-25 · 0</title></rect>
+<rect x="160.6" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-11-26 · 0</title></rect>
+<rect x="185.0" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-11-27 · 0</title></rect>
+<rect x="209.5" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-11-28 · 0</title></rect>
+<text x="216" y="203" fill="#e3dbc0" font-size="21" font-weight="500" text-anchor="middle" letter-spacing="0">11/28</text>
+<rect x="234.0" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-11-29 · 0</title></rect>
+<rect x="258.4" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-11-30 · 0</title></rect>
+<rect x="282.9" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-12-01 · 0</title></rect>
+<rect x="307.4" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-12-02 · 0</title></rect>
+<rect x="331.8" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-12-03 · 0</title></rect>
+<rect x="356.3" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-12-04 · 0</title></rect>
+<rect x="380.8" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-12-05 · 0</title></rect>
+<text x="388" y="203" fill="#e3dbc0" font-size="21" font-weight="500" text-anchor="middle" letter-spacing="0">12/05</text>
+<rect x="405.2" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-12-06 · 0</title></rect>
+<rect x="429.7" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-12-07 · 0</title></rect>
+<rect x="454.2" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-12-08 · 0</title></rect>
+<rect x="478.6" y="160" width="14" height="11" fill="url(#bars)" rx="3"><title>2026-12-09 · 2</title></rect>
+<rect x="503.1" y="144" width="14" height="27" fill="url(#bars)" rx="3"><title>2026-12-10 · 5</title></rect>
+<rect x="527.6" y="166" width="14" height="5" fill="url(#bars)" rx="3"><title>2026-12-11 · 1</title></rect>
+<rect x="552.0" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-12-12 · 0</title></rect>
+<text x="559" y="203" fill="#e3dbc0" font-size="21" font-weight="500" text-anchor="middle" letter-spacing="0">12/12</text>
+<rect x="576.5" y="166" width="14" height="5" fill="#63766a" rx="3"><title>2026-12-13 · 0</title></rect>
+<rect x="601.0" y="138" width="14" height="33" fill="url(#bars)" rx="3"><title>2026-12-14 · 6</title></rect>
+<rect x="625.4" y="144" width="14" height="27" fill="url(#bars)" rx="3"><title>2026-12-15 · 5</title></rect>
+<rect x="649.9" y="160" width="14" height="11" fill="url(#bars)" rx="3"><title>2026-12-16 · 2</title></rect>
+<rect x="674.4" y="84" width="14" height="87" fill="url(#bars)" rx="3"><title>2026-12-17 · 16</title></rect>
+<rect x="698.8" y="149" width="14" height="22" fill="url(#bars)" rx="3"><title>2026-12-18 · 4</title></rect>
+<rect x="723.3" y="144" width="14" height="27" fill="url(#bars)" rx="3"><title>2026-12-19 · 5</title></rect>
+<rect x="747.8" y="122" width="14" height="49" fill="url(#bars)" rx="3"><title>2026-12-20 · 9</title></rect>
+<text x="767" y="203" fill="#e3dbc0" font-size="21" font-weight="500" text-anchor="end" letter-spacing="0">12/20</text>
+<text x="681" y="76" fill="#ffdb8d" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0">16</text>
+</g></svg>
