@@ -1,4 +1,4 @@
-<img src="./assets/yami-library.webp" width="100%" alt="Yami · 金色の闇 · Golden Darkness，放学后在图书馆看书的小暗，桌上放着鲷鱼烧">
+<img src="./assets/yami-dual.webp" width="100%" alt="Yami · 金色の闇 · Golden Darkness，左侧是觉醒后长出黑角与爪刃的小暗，右侧是穿校服在图书馆读书的她。">
 
 <a href="https://github.com/miguelitomorales892-arch/zhiju-rag"><picture><source media="(max-width: 1011px)" srcset="./assets/library-zhiju-0-m.png"><img align="middle" width="70%" src="./assets/library-zhiju-0.png" alt="知据 · 跨库检索与问答。一次检索多份技术文档，点击引用可定位到原文行。 Python / LangChain / FastAPI"></picture></a><a href="https://github.com/miguelitomorales892-arch/zhiju-rag#界面演示"><picture><source media="(max-width: 1011px)" srcset="./assets/library-zhiju-1-m.png"><img align="middle" width="15%" src="./assets/library-zhiju-1.png" alt="知据 · 界面演示"></picture></a><a href="https://github.com/miguelitomorales892-arch/zhiju-rag#实测结果"><picture><source media="(max-width: 1011px)" srcset="./assets/library-zhiju-2-m.png"><img align="middle" width="15%" src="./assets/library-zhiju-2.png" alt="知据 · 评测结果"></picture></a>
 
